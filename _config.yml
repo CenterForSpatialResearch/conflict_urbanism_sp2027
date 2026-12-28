@@ -1,0 +1,33 @@
+# Site settings
+
+# The name of this repository, with a slash in front. If the repository is
+# renamed, change it here and in the image links in _posts.
+baseurl: "/conflict_urbanism_sp2027"
+
+title: Conflict Urbanism 2027
+author: Laura Kurgan
+teaching_assistant: to be announced # replace with the TA's name; it appears on the About page
+externallink: ljk33@columbia.edu # shown in the footer; an email or a web address
+description: >-
+  Student projects from the Spring 2027 Conflict Urbanism seminar.
+
+# Build settings - no need to change these
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Publish a post even if the date in its header hasn't arrived yet
+future: true
+
+# The pages linked at the top of the site
+header_pages:
+  - about.md
+  - tutorial_making_posts.md
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

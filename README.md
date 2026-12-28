@@ -6,13 +6,6 @@ It is built on the [course publication template](https://github.com/CenterForSpa
 
 **Students:** start with [the tutorial](tutorial_making_posts.md) and [the template page](_posts/2027-01-19-last-first.md).
 
-## Setting up (instructor or TA)
-
-1. Create a new **public** repository named `conflict_urbanism_sp2027`, with nothing in it. The name matters, because the image links use it.
-2. Upload the contents of this folder to it.
-3. Go to **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then the `main` branch and the `/ (root)` folder, and save.
-4. After a few minutes the site is at `https://<account>.github.io/conflict_urbanism_sp2027/`.
-
 ## Adding the TA and students
 
 Collect everyone's GitHub username. Go to **Settings > Collaborators** and invite each person with write access. They have to accept the emailed invitation before they can upload.
